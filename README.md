@@ -1,4 +1,4 @@
-# cybersecurity-learning-log
+
 # Cybersecurity Learning Log
 
 Documenting my daily transition from CS fundamentals into cybersecurity and AI security—combining hands-on TryHackMe labs with real-world incident analysis.
