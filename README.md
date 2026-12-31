@@ -10,6 +10,10 @@ Documenting my daily transition from CS fundamentals into cybersecurity and AI s
 | 2 | 2026-12-26 | TryHackMe Lab | Defensive Security Intro | Switched to the blue-team mindset—learned core SOC workflows, Threat Intel, DFIR, and Malware Analysis by triaging a simulated alert, verifying a malicious IP, and blocking it. |
 | 3 | 2026-12-27 | TryHackMe Lab | Careers in Cyber | Mapped core cybersecurity roles (Security Analyst, Security Engineer, Incident Responder, DFIR, Malware Analyst, Pentester, Red Teamer) and key incident metrics (MTTD, MTTA, MTTR). |
 | 4 | 2026-12-28 | TryHackMe Lab | Inside a Computer | Explored core PC hardware components and the boot process, troubleshooting a wrong startup drive (removing the older mechanical HDD to boot from the faster SSD). |
+| 5 | 2026-12-31 | OverTheWire Bandit | Levels 12–13 (Nested Archives) | Identified actual file headers with `file` instead of trusting extensions; unwrapped layered `bzip2`, `gzip`, and `POSIX tar` archives using `mv`, `bunzip2`, `gunzip`, and `tar -xf`. |
+| 6 | 2026-12-31 | OverTheWire Bandit | Levels 13–14 (SSH Keys) | Bypassed `localhost` SSH blocks by moving `sshkey.private` to Windows; fixed CRLF `invalid format` errors via PowerShell, restricted permissions with `icacls`, and connected with `ssh -i`. |
+| 7 | 2026-12-31 | OverTheWire Bandit | Levels 14–15 (Netcat & TCP) | Submitted level credentials to a plain TCP service on `localhost:30000` by piping into `nc` (`cat /etc/bandit_pass/bandit14 \| nc localhost 30000`). |
+| 8 | 2026-12-31 | OverTheWire Bandit | Levels 15–16 (SSL/TLS) | Connected to an encrypted service on `localhost:30001` using `openssl s_client -connect localhost:30001 -ign_eof -quiet` (since plain `nc` only handles unencrypted traffic). |
 
 ## Case Study Framework
 Each real-world cyber incident I analyze follows a 5-column breakdown:
